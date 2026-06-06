@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://stahe.github.io/es-nhibernate-dotnet-dec-2011/conclusion.html">
       
       
-        <link rel="prev" href="integracion-de-springnhibernate.html">
+        <link rel="prev" href="integracion-spring--nhibernate.html">
       
       
       
@@ -54,6 +54,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -301,14 +303,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introduccion-a-nhibernate-orm.html" class="md-nav__link">
+      <a href="introduccion-al-orm-nhibernate.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introducción a NHibernate ORM
+    1. Introducción al ORM NHibernate
   
 
     
@@ -328,14 +330,14 @@
   
   
     <li class="md-nav__item">
-      <a href="integracion-de-springnhibernate.html" class="md-nav__link">
+      <a href="integracion-spring--nhibernate.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Integración de Spring/NHibernate
+    2. Integración Spring / NHibernate
   
 
     
@@ -402,63 +404,63 @@
 
 
 
-<p><a id="refheading867052117501572"></a></p>
+<p><span id="refheading867052117501572" name="refheading867052117501572" class="odt-bookmark-anchor"></span></p>
 <h1 id="3-conclusion">3. <span style="color: #365f91">Conclusión</span></h1>
-<p>Hemos presentado los conceptos clave de NHibernate. El código de ejemplo está disponible |AQUÍ| en forma de dos proyectos de Visual Studio 2010.</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000070B0000035CC6A3892B.png" width="680" height="324" style="display:inline-block; margin:4px;width:17.997cm;height:8.585cm;" class="odt-zoomable" data-zoom-src="images/100000000000070B0000035CC6A3892B.png" /></td></tr></table>
+<p>Hemos presentado los conceptos importantes de Nhibernate. El código de los ejemplos está disponible |ICI| en forma de dos proyectos de Visual Studio 2010.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000070B0000035CC6A3892B.png" width="680" height="324" style="display:inline-block; margin:4px;width:17.997cm;height:8.583cm;" class="odt-zoomable" data-zoom-src="images/100000000000070B0000035CC6A3892B.png" /></td></tr></table>
 
 <p>El proyecto [pam-nhibernate-demos] incluye tres archivos de configuración [1]:</p>
 <ul>
   <li>uno para el SGBD MySQL [App.config.MySQL]
   </li>
-  <li>uno para el SGBD SQL Server [App.config.SQLServer]
+  <li>uno para SGBD, SQL y Server [App.config.SQLServer]
   </li>
   <li>uno para el SGBD SQL Server Compact [App.config.SQLServerCe]
   </li>
 </ul>
 
-<p>Para utilizarlos, basta con sustituir [App.config] por el archivo correspondiente.</p>
+<p>Para utilizarlos, basta con sustituir [App.config] por el archivo adecuado.</p>
 <p>En [2], la carpeta completa que acompaña a este documento:</p>
 <ul>
   <li>la carpeta [databases] [3] contiene 
     <ul>
-      <li>un script SQL para generar la base de datos MySQL
+      <li>un script SQL para generar la base MySQL
       </li>
-      <li>una base de datos de SQL Server 2005
+      <li>una base de datos SQL Server 2005
       </li>
-      <li>una base de datos de SQL Server Compact 3.5
+      <li>una base de datos SQL Server Compact 3.5
       </li>
     </ul>
   </li>
-  <li>la carpeta [libnet4] [4] contiene las DLL necesarias para el proyecto de Visual Studio.
+  <li>la carpeta [libnet4] [4] contiene los archivos DLL necesarios para el proyecto de Visual Studio.
   </li>
-  <li>Las carpetas [pam-nhibernate-demos] y [pam-spring-nhibernate-dao] corresponden a los dos proyectos de Visual Studio 2010 mencionados anteriormente.
+  <li>Las carpetas [pam-nhibernate-demos] y [pam-spring-nhibernate-dao] corresponden a los dos proyectos de Visual Studio 2010 estudiados anteriormente.
   </li>
 </ul>
 
-<p>Este documento se puede profundizar mediante un caso práctico:</p>
+<p>Este documento puede ampliarse posteriormente con un caso práctico:</p>
 <ul>
-  <li><b>Creación de una aplicación de tres capas con ASP.NET, C#, Spring.net y Nhibernate </b>[<a href="https://stahe.github.io/en-pam-aspnet-juin-2010/"><u><span style="color: #0563c1">https://stahe.github.io/en-pam-aspnet-juin-2010/</span></u></a>]
+  <li><b>Creación de una aplicación de tres capas con ASP.NET, C#, Spring.net y Nhibernate </b>[http://tahe.developpez.com/dotnet/pam-aspnet/]
   </li>
 </ul>
 
-<p>La aplicación de este estudio de caso tiene la siguiente estructura de tres capas:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000076F0000015CFFB7ECD1.png" width="680" height="124" style="display:inline-block; margin:4px;width:17.997cm;height:3.291cm;" class="odt-zoomable" data-zoom-src="images/100000000000076F0000015CFFB7ECD1.png" /></td></tr></table>
+<p>La aplicación de este caso práctico tiene la siguiente estructura de tres capas:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000076F0000015CFFB7ECD1.png" width="680" height="124" style="display:inline-block; margin:4px;width:17.997cm;height:3.29cm;" class="odt-zoomable" data-zoom-src="images/100000000000076F0000015CFFB7ECD1.png" /></td></tr></table>
 
 <ul>
-  <li>La capa [1-DAO] (DAO = Objeto de acceso a datos) se encarga del acceso a los datos. Los datos se almacenan en una base de datos. La capa [DAO] utiliza el marco NHibernate para acceder a los datos.
+  <li>La capa [1-dao] (dao=Data Access Object) se encarga del acceso a los datos. Estos se almacenan en una base de datos. La capa [dao] utiliza el marco Nhibernate para acceder a los datos.
   </li>
-  <li>La capa [2-business] se encarga de la lógica de negocio de la aplicación, concretamente de los cálculos de nóminas.
+  <li>La capa [2-métier] se encarga del aspecto empresarial de la aplicación, el cálculo de una nómina.
   </li>
-  <li>La capa [3-presentation] se encarga de la presentación de los datos al usuario y de la ejecución de las solicitudes de los usuarios. Se trata de una capa web/ASP.NET.
+  <li>La capa [3-présentation] se encarga de la presentación de los datos al usuario y de la ejecución de sus consultas. Se trata de una capa web / ASP.NET.
   </li>
-  <li>Las tres capas se han hecho independientes mediante el uso de interfaces .NET
+  <li>Las tres capas son independientes gracias al uso de interfaces .NET
   </li>
-  <li>La integración de las diferentes capas se gestiona mediante <b>Spring.NET</b>
+  <li>La integración de las diferentes capas se lleva a cabo mediante <b>Spring.NET</b>
   </li>
 </ul>
 
-<p>Y, por supuesto, puedes consultar libros de referencia como el citado al principio de este documento:</p>
+<p>Y, por supuesto, se pueden consultar libros de referencia como el citado al principio de este documento:</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
 <p><strong>Título</strong>: NHibernate in Action, <strong>Autor</strong>: Pierre-Henri Kuaté, <strong>Editorial</strong>: Manning, <strong>ISBN-13</strong>: 978-1932394924</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />

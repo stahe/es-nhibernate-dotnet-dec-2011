@@ -12,10 +12,10 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-nhibernate-dotnet-dec-2011/integracion-de-springnhibernate.html">
+        <link rel="canonical" href="https://stahe.github.io/es-nhibernate-dotnet-dec-2011/integracion-spring--nhibernate.html">
       
       
-        <link rel="prev" href="introduccion-a-nhibernate-orm.html">
+        <link rel="prev" href="introduccion-al-orm-nhibernate.html">
       
       
         <link rel="next" href="conclusion.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>2. Integración de Spring/NHibernate - Introducción al marco NHibernate para la plataforma .NET</title>
+        <title>2. Integración Spring / NHibernate - Introducción al marco NHibernate para la plataforma .NET</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#2-integracion-de-springnhibernate" class="md-skip">
+        <a href="#2-integracion-spring-nhibernate" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              2. Integración de Spring/NHibernate
+              2. Integración Spring / NHibernate
             
           </span>
         </div>
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introduccion-a-nhibernate-orm.html" class="md-nav__link">
+      <a href="introduccion-al-orm-nhibernate.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introducción a NHibernate ORM
+    1. Introducción al ORM NHibernate
   
 
     
@@ -346,7 +348,7 @@
   <span class="md-ellipsis">
     
   
-    2. Integración de Spring/NHibernate
+    2. Integración Spring / NHibernate
   
 
     
@@ -357,14 +359,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="integracion-de-springnhibernate.html" class="md-nav__link md-nav__link--active">
+      <a href="integracion-spring--nhibernate.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Integración de Spring/NHibernate
+    2. Integración Spring / NHibernate
   
 
     
@@ -393,19 +395,19 @@
   <a href="#21-la-capa-de-acceso-a-datos-dao" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.1. La capa de acceso a datos [DAO]
+        2.1. La capa de acceso a datos [dao]
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="2.1. La capa de acceso a datos [DAO]">
+    <nav class="md-nav" aria-label="2.1. La capa de acceso a datos [dao]">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#211-el-proyecto-de-visual-studio-c-para-la-capa-dao" class="md-nav__link">
+  <a href="#211-el-proyecto-de-visual-studio-c-de-la-capa-dao" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.1.1. El proyecto de Visual Studio C# para la capa [DAO]
+        2.1.1. El proyecto de Visual Studio C# de la capa [dao]
       
     </span>
   </a>
@@ -424,10 +426,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#213-entidades-de-la-capa-dao" class="md-nav__link">
+  <a href="#213-las-entidades-de-la-capa-dao" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.1.3. Entidades de la capa [dao]
+        2.1.3. Las entidades de la capa [dao]
       
     </span>
   </a>
@@ -450,7 +452,7 @@
   <a href="#2141-el-archivo-appconfig" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.1.4.1. El archivo [ App.config]
+        2.1.4.1. El archivo [App.config]
       
     </span>
   </a>
@@ -519,10 +521,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2154-implementacion-del-metodo-getemployee" class="md-nav__link">
+  <a href="#2154-implementacion-del-metodo-getemploye" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.1.5.4. Implementación del método GetEmployee
+        2.1.5.4. Implementación del método GetEmploye
       
     </span>
   </a>
@@ -543,12 +545,12 @@
   <a href="#22-pruebas-de-la-capa-dao" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.2. Pruebas de la capa [DAO]
+        2.2. Pruebas de la capa [dao]
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="2.2. Pruebas de la capa [DAO]">
+    <nav class="md-nav" aria-label="2.2. Pruebas de la capa [dao]">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -585,10 +587,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#224-generacion-de-la-dll-de-la-capa-dao-con" class="md-nav__link">
+  <a href="#224-generacion-de-l-e-la-dll-de-la-capa-dao" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.2.4. Generación de la DLL de la capa [dao] con
+        2.2.4. Generación de l e la DLL de la capa [dao]
       
     </span>
   </a>
@@ -652,94 +654,94 @@
 
 
 
-<p><a id="refheading796012061520258"></a></p>
-<h1 id="2-integracion-de-springnhibernate">2. <span style="color: #365f91">Integración de Spring/NHibernate</span></h1>
-<p>El marco <strong>Spring</strong> proporciona clases de utilidad para trabajar con el marco <strong>NHibernate</strong>. El uso de estas clases facilita la escritura de código para acceder a datos desde un sistema de gestión de bases de datos. Consideremos la siguiente arquitectura multicapa:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000007630000015DFB927A20.png" width="680" height="126" style="display:inline-block; margin:4px;width:17.997cm;height:3.321cm;" class="odt-zoomable" data-zoom-src="images/10000000000007630000015DFB927A20.png" /></td></tr></table>
+<p><span id="refheading796012061520258" name="refheading796012061520258" class="odt-bookmark-anchor"></span></p>
+<h1 id="2-integracion-spring-nhibernate">2. <span style="color: #365f91">Integración Spring / NHibernate</span></h1>
+<p>El marco <strong>Spring</strong> ofrece clases de utilidades para trabajar con el marco <strong>NHibernate</strong>. El uso de estas clases facilita la escritura del código de acceso a los datos de un SGBD. Consideremos la siguiente arquitectura multicapa:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007630000015DFB927A20.png" width="680" height="126" style="display:inline-block; margin:4px;width:17.997cm;height:3.321cm;" class="odt-zoomable" data-zoom-src="images/10000000000007630000015DFB927A20.png" /></td></tr></table>
 
-<p>En las siguientes secciones, construiremos una capa [DAO] utilizando [Spring / NHibernate] mediante comentarios sobre el código de una solución funcional. No intentaremos abarcar todas las configuraciones o usos posibles del marco [Spring / NHibernate]. Los lectores pueden adaptar la solución propuesta a sus propias necesidades con la ayuda de la documentación de Spring.NET [<a href="https://springframework.net/"><u><span style="color: #0563c1">Spring.NET | Página de inicio</span></u></a>] (diciembre de 2011).</p>
-<p><a id="refheading1885161168461456"></a></p>
-<h2 id="21-la-capa-de-acceso-a-datos-dao">2.1. <span style="color: #4f81bd">La capa de acceso a datos [DAO]</span></h2>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000075D0000015B50BD7686.png" width="680" height="125" style="display:inline-block; margin:4px;width:17.997cm;height:3.313cm;" class="odt-zoomable" data-zoom-src="images/100000000000075D0000015B50BD7686.png" /></td></tr></table>
+<p>A continuación, construiremos una capa [dao] con [Spring / NHibernate] comentando el código de una solución funcional. No pretenderemos ofrecer todas las posibilidades de configuración o uso del marco [Spring / Nhibernate]. El lector podrá adaptar la solución propuesta a sus propios problemas con la ayuda de la documentación de Spring.NET [Spring.NET | Homepage ] (diciembre de 2011).</p>
+<p><span id="refheading1885161168461456" name="refheading1885161168461456" class="odt-bookmark-anchor"></span></p>
+<h2 id="21-la-capa-de-acceso-a-datos-dao">2.1. <span style="color: #4f81bd">La capa de acceso a datos [dao]</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000075D0000015B50BD7686.png" width="680" height="125" style="display:inline-block; margin:4px;width:17.997cm;height:3.313cm;" class="odt-zoomable" data-zoom-src="images/100000000000075D0000015B50BD7686.png" /></td></tr></table>
 
-<p>La base de datos es la base de datos MySQL [dbpam_nhibernate] ya presentada en la sección<a href="#bd-mysql-nhibernate"><u><span style="color: #0563c1"> 1.2</span></u></a>. La capa [DAO] implementa la siguiente interfaz C#:</p>
+<p>La base de datos es la base MySQL [dbpam_nhibernate] ya presentada en el apartado<a href="introduccion-al-orm-nhibernate.html#bd-mysql-nhibernate"><u><span style="color: #0563c1"> 1.2</span></u></a>. La capa [dao] implementa la siguiente interfaz C#:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> Pam.Dao.Entites;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span> Pam.Dao.Service {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">public</span> <span style="color:#0000ff">interface</span> <span style="color:#2b91af">IPamDao</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// list of all employee identities </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // lista de todas las identidades de los empleados </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#2b91af">Employe</span>[] GetAllIdentitesEmployes();</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// an individual employee with benefits </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // un empleado privado con beneficios </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#2b91af">Employe</span> GetEmploye(<span style="color:#0000ff">string</span> ss);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// list of all contributions </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // lista de todos los cotisations </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#2b91af">Cotisations</span> GetCotisations();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><a id="refheading1885181168461456"></a>
-<a id="vsdaoibatis11"></a></p>
-<h3 id="211-el-proyecto-de-visual-studio-c-para-la-capa-dao">2.1.1. <span style="color: #4f81bd">El proyecto de Visual Studio C# para la capa [DAO]</span></h3>
-<p>El proyecto de Visual Studio para la capa [dao] es el siguiente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000070E000002544BB5E9A8.png" width="680" height="224" style="display:inline-block; margin:4px;width:17.997cm;height:5.939cm;" class="odt-zoomable" data-zoom-src="images/100000000000070E000002544BB5E9A8.png" /></td></tr></table>
+<p><span id="vsdaoibatis11" name="vsdaoibatis11" class="odt-bookmark-anchor"></span>
+<span id="refheading1885181168461456" name="refheading1885181168461456" class="odt-bookmark-anchor"></span></p>
+<h3 id="211-el-proyecto-de-visual-studio-c-de-la-capa-dao">2.1.1. <span style="color: #4f81bd">El proyecto de Visual Studio C# de la capa [dao]</span></h3>
+<p>El proyecto de Visual Studio de la capa [dao] es el siguiente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000070E000002544BB5E9A8.png" width="680" height="224" style="display:inline-block; margin:4px;width:17.997cm;height:5.939cm;" class="odt-zoomable" data-zoom-src="images/100000000000070E000002544BB5E9A8.png" /></td></tr></table>
 
 <ul>
-  <li>en [1], el proyecto en su conjunto
+  <li>en [1], el proyecto en su totalidad
     <ul>
-      <li>la carpeta [pam] contiene las clases del proyecto, así como la configuración de entidades de NHibernate
+      <li>la carpeta [pam] contiene las clases del proyecto, así como la configuración de las entidades NHibernate
       </li>
-      <li>los archivos [App.config] y [Dao.xml] configuran el marco Spring/NHibernate. Tendremos que describir el contenido de estos dos archivos.
+      <li>los archivos [App.config] y [Dao.xml] configuran el framework Spring / NHibernate. Tendremos que describir el contenido de estos dos archivos.
       </li>
     </ul>
   </li>
-  <li>En [2], las distintas clases del proyecto
+  <li>En [2], las diferentes clases del proyecto
     <ul>
-      <li>En la carpeta [entities], encontramos las entidades NHibernate estudiadas en el proyecto anterior (véase la página<a href="#nhibernate-demos-mapping"><u><span style="color: #0563c1"> 14</span></u></a>)
+      <li>en la carpeta [entites] encontramos las entidades NHibernate estudiadas en el proyecto anterior (véase la página<a href="introduccion-al-orm-nhibernate.html#nhibernate-demos-mapping"><u><span style="color: #0563c1"> 14</span></u></a>)
       </li>
-      <li>En la carpeta [service], encontramos la interfaz [IPamDao] y su implementación con el marco Spring/NHibernate [PamDaoSpringNHibernate].
+      <li>en la carpeta [service], encontramos la interfaz [IPamDao] y su implementación con el framework Spring / NHibernate [PamDaoSpringNHibernate].
       </li>
-      <li>La carpeta [tests] contiene las pruebas para la interfaz [IPamDao].
+      <li>La carpeta [tests] contiene las pruebas de la interfaz [IPamDao].
       </li>
     </ul>
   </li>
-  <li>En [3], las referencias del proyecto. La integración de Spring/NHibernate requiere nuevas DLL [4].
+  <li>En [3], las referencias del proyecto. La integración Spring / NHibernate requiere nuevas DLL [4].
   </li>
 </ul>
 
-<p>En las referencias del proyecto [3], encontramos los siguientes archivos DLL:</p>
+<p>En las referencias [3] del proyecto, se encuentran las siguientes DLL:</p>
 <ul>
-  <li><i>NHibernate</i>: para el ORM de NHibernate
+  <li><i>NHibernate</i>: para ORM NHibernate
   </li>
-  <li><i>MySql.Data</i>: el controlador ADO.NET para el SGBD MySQL 5
+  <li><i>MySql.Data</i>: el controlador ADO.NET del SGBD MySQL 5
   </li>
-  <li><i>Spring.Core</i>: para el marco Spring, que se encarga de la integración de capas
+  <li><i>Spring.Core</i>: para el framework Spring, que garantiza la integración de las capas
   </li>
-  <li><i>log4net</i>: una biblioteca de registro
+  <li><i>log4net</i>: una biblioteca de registros
   </li>
   <li><i>nunit.framework</i>: una biblioteca de pruebas unitarias
   </li>
-  <li><i>Spring.Aop, Spring.Data </i>y <i>Spring.Data.NHibernate32</i>: proporcionan compatibilidad con Spring/NHibernate.
+  <li><i>Spring.Aop, Spring.Data </i>y <i>Spring.Data.NHibernate32</i>: garantizan la compatibilidad con Spring / NHibernate.
   </li>
 </ul>
 
-<p>Nos aseguraremos de que la propiedad <em>«Copiar a local</em>» de todos estos archivos DLL esté establecida en <em>True</em>.</p>
-<p><a id="refheading1885201168461456"></a></p>
+<p>Nos aseguraremos de que todas estas DLL tengan su propiedad «<em>Copia local</em>» establecida en <em>True</em>.</p>
+<p><span id="refheading1885201168461456" name="refheading1885201168461456" class="odt-bookmark-anchor"></span></p>
 <h3 id="212-configuracion-del-proyecto-c">2.1.2. <span style="color: #4f81bd">Configuración del proyecto C#</span></h3>
-<p>El proyecto se estructura de la siguiente manera:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000031D00000148E93FB6ED.png" width="399" height="164" style="display:inline-block; margin:4px;width:10.545cm;height:4.339cm;" class="odt-zoomable" data-zoom-src="images/100000000000031D00000148E93FB6ED.png" /></td></tr></table>
+<p>El proyecto está configurado de la siguiente manera:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000031D00000148E93FB6ED.png" width="399" height="164" style="display:inline-block; margin:4px;width:10.545cm;height:4.339cm;" class="odt-zoomable" data-zoom-src="images/100000000000031D00000148E93FB6ED.png" /></td></tr></table>
 
 <ul>
-  <li>En [1], el nombre del ensamblado del proyecto es [pam-dao-spring-nhibernate]. Este nombre aparece en varios archivos de configuración del proyecto.
+  <li>en [1], el nombre del ensamblado del proyecto es [pam-dao-spring-nhibernate]. Este nombre aparece en varios archivos de configuración del proyecto.
   </li>
 </ul>
-<p><a id="refheading1885221168461456"></a></p>
-<h3 id="213-entidades-de-la-capa-dao">2.1.3. <span style="color: #4f81bd">Entidades de la capa [dao]</span></h3>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004D6000001968213506A.png" width="619" height="203" style="display:inline-block; margin:4px;width:16.378cm;height:5.371cm;" class="odt-zoomable" data-zoom-src="images/10000000000004D6000001968213506A.png" /></td></tr></table>
+<p><span id="refheading1885221168461456" name="refheading1885221168461456" class="odt-bookmark-anchor"></span></p>
+<h3 id="213-las-entidades-de-la-capa-dao">2.1.3. <span style="color: #4f81bd">Las entidades de la capa [dao]</span></h3>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004D6000001968213506A.png" width="619" height="203" style="display:inline-block; margin:4px;width:16.378cm;height:5.371cm;" class="odt-zoomable" data-zoom-src="images/10000000000004D6000001968213506A.png" /></td></tr></table>
 
-<p>Las entidades (objetos) necesarias para la capa [dao] se han reunido en la carpeta [entities] [1] del proyecto. Estas entidades son las mismas que las del proyecto anterior (véase la sección<a href="#nhibernate-demos-mapping"><u><span style="color: #0563c1"> 1.3.2</span></u></a>), con una diferencia que se encuentra en los archivos de configuración de NHibernate. Tomemos, por ejemplo, el archivo [Employee.hbm.xml]:</p>
+<p>Las entidades (objetos) necesarias para la capa [dao] se han reunido en la carpeta [entites] [1] del proyecto. Estas entidades son las del proyecto anterior (véase el apartado<a href="introduccion-al-orm-nhibernate.html#nhibernate-demos-mapping"><u><span style="color: #0563c1"> 1.3.2</span></u></a>), con una diferencia que se encuentra en los archivos de configuración NHibernate. Tomemos, por ejemplo, el archivo [Employe.hbm.xml]:</p>
 <ul>
-  <li>en [2], el archivo está configurado para ser incluido en el ensamblado del proyecto
+  <li>en [2], el archivo está configurado para incorporarse al ensamblado del proyecto
   </li>
 </ul>
 
@@ -765,21 +767,21 @@
 </code></pre></div>
 
 <ul>
-  <li>línea 3: el atributo assembly indica que el archivo [Employe.hbm.xml] se encuentra en el ensamblado [pam-dao-spring-nhibernate]
+  <li>línea 3: el atributo assembly indica que el archivo [Employe.hbm.xml] se encontrará en el ensamblado [pam-dao-spring-nhibernate]
   </li>
 </ul>
 
-<p>Además, en la carpeta [entities], encontramos una clase de excepción utilizada por el proyecto:</p>
+<p>Por otra parte, en la carpeta [entites], encontramos una clase de excepción utilizada por el proyecto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> System;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span> Pam.Dao.Entites {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">public</span> <span style="color:#0000ff">class</span> <span style="color:#2b91af">PamException</span> : <span style="color:#2b91af">Exception</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// the error code </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // el código de error </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">int</span> Code { <span style="color:#0000ff">get</span>; <span style="color:#0000ff">set</span>; }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// manufacturers </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // fabricantes </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> PamException() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
@@ -801,24 +803,24 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>La clase [PamException] se derivó de la clase [Exception] (línea 4) para añadir un código de error (línea 7).</p>
-<p><a id="refheading1885241168461456"></a></p>
+<p>La clase [PamException] se ha derivado de la clase [Exception] (línea 4) para añadirle un código de error (línea 7).</p>
+<p><span id="refheading1885241168461456" name="refheading1885241168461456" class="odt-bookmark-anchor"></span></p>
 <h3 id="214-configuracion-de-spring-nhibernate">2.1.4. <span style="color: #4f81bd">Configuración de Spring / NHibernate</span></h3>
 <p>Volvamos al proyecto de Visual C#:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002370000011E2410CBB3.png" width="284" height="143" style="display:inline-block; margin:4px;width:7.502cm;height:3.784cm;" class="odt-zoomable" data-zoom-src="images/10000000000002370000011E2410CBB3.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002370000011E2410CBB3.png" width="284" height="143" style="display:inline-block; margin:4px;width:7.502cm;height:3.784cm;" class="odt-zoomable" data-zoom-src="images/10000000000002370000011E2410CBB3.png" /></td></tr></table>
 
 <ul>
-  <li>En [1], los archivos [App.config] y [Dao.xml] configuran la integración de Spring / NHibernate
+  <li>En [1], los archivos [App.config] y [Dao.xml] configuran la integración Spring / NHibernate
   </li>
 </ul>
-<p><a id="refheading2522201168461456"></a>
-<a id="appconfig-metier-dao-springnhibernate"></a></p>
-<h4 id="2141-el-archivo-appconfig">2.1.4.1. <span style="color: #4f81bd"><em>El archivo [</em> <em>App.config]</em></span></h4>
+<p><span id="refheading2522201168461456" name="refheading2522201168461456" class="odt-bookmark-anchor"></span>
+<span id="appconfig-metier-dao-springnhibernate" name="appconfig-metier-dao-springnhibernate" class="odt-bookmark-anchor"></span></p>
+<h4 id="2141-el-archivo-appconfig">2.1.4.1. <span style="color: #4f81bd">El archivo [App.config]</span></h4>
 <p>El archivo [App.config] es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;?</span><span style="color:#a31515">xml</span><span style="color:#0000ff"> </span><span style="color:#ff0000">version</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">1.0</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">encoding</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">utf-8</span>&quot;<span style="color:#0000ff"> ?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#a31515">configuration</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- configuration sections --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- secciones de configuración --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">configSections</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">sectionGroup</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">spring</span>&quot;<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">            &lt;</span><span style="color:#a31515">section</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">parsers</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">type</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Spring.Context.Support.NamespaceParsersSectionHandler, Spring.Core</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
@@ -829,7 +831,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;/</span><span style="color:#a31515">configSections</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- spring configuration --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- configuración de muelles --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">spring</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">parsers</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">            &lt;</span><span style="color:#a31515">parser</span><span style="color:#0000ff"> </span><span style="color:#ff0000">type</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Spring.Data.Config.DatabaseNamespaceParser, Spring.Data</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
@@ -839,8 +841,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;/</span><span style="color:#a31515">context</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;/</span><span style="color:#a31515">spring</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- This section contains the log4net configuration settings --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- NOTE IMPORTANTE: logs are not active by default. They must be activated by program</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- Esta sección contiene los parámetros de configuración de log4net --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- NOTE IMPORTANTE: los registros no están activos por defecto. Deben activarse mediante el programa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    avec l&#x27;instruction log4net.Config.XmlConfigurator.Configure();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">    ! </span><span style="color:#0000ff">--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">log4net</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -850,17 +852,17 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">            &lt;/</span><span style="color:#a31515">layout</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;/</span><span style="color:#a31515">appender</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#0000ff">&lt;!-- Set default logging level to DEBUG --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;!-- Establezca el nivel de registro por defecto en DEBUG --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">root</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">            &lt;</span><span style="color:#a31515">level</span><span style="color:#0000ff"> </span><span style="color:#ff0000">value</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">DEBUG</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">            &lt;</span><span style="color:#a31515">appender-ref</span><span style="color:#0000ff"> </span><span style="color:#ff0000">ref</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">ConsoleAppender</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;/</span><span style="color:#a31515">root</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#0000ff">&lt;!-- Set logging for Spring . Logger names in Spring correspond to the namespace --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;!-- Establece el registro para Spring.  Los nombres de los registradores en Spring corresponden al espacio de nombres --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">logger</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Spring</span>&quot;<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">            &lt;</span><span style="color:#a31515">level</span><span style="color:#0000ff"> </span><span style="color:#ff0000">value</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">INFO</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;/</span><span style="color:#a31515">logger</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">logger</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Spring.Data</span>&quot;<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">            &lt;</span><span style="color:#a31515">level</span><span style="color:#0000ff"> </span><span style="color:#ff0000">value</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">DEBUG</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;/</span><span style="color:#a31515">logger</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -873,21 +875,21 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#a31515">configuration</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>El archivo [App.config] anterior configura Spring (líneas 5–9, 15–22) y log4net (línea 10, líneas 28–53), pero no NHibernate. Los objetos de Spring no se configuran en [App.config], sino en el archivo [Dao.xml] (línea 20). Por lo tanto, la configuración de Spring/NHibernate, que consiste en declarar objetos específicos de Spring, se encuentra en este archivo.</p>
-<p><a id="refheading2522221168461456"></a></p>
+<p>El archivo [App.config] anterior configura Spring (líneas 5-9, 15-22), log4net (línea 10, líneas 28-53), pero no NHibernate. Los objetos de Spring no se configuran en [App.config], sino en el archivo [Dao.xml] (línea 20). Por lo tanto, la configuración de Spring / NHibernate, que consiste en declarar objetos Spring específicos, se encontrará en este archivo.</p>
+<p><span id="refheading2522221168461456" name="refheading2522221168461456" class="odt-bookmark-anchor"></span></p>
 <h4 id="2142-el-archivo-daoxml">2.1.4.2. <span style="color: #4f81bd">El archivo [Dao.xml]</span></h4>
-<p>El archivo [Dao.xml], que contiene los objetos gestionados por Spring, es el siguiente:</p>
+<p>El archivo [Dao.xml], que reúne los objetos gestionados por Spring, es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;?</span><span style="color:#a31515">xml</span><span style="color:#0000ff"> </span><span style="color:#ff0000">version</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">1.0</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">encoding</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">utf-8</span>&quot;<span style="color:#0000ff"> ?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#a31515">objects</span><span style="color:#0000ff"> </span><span style="color:#ff0000">xmlns</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">http://www.springframework.net</span>&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">         </span><span style="color:#ff0000">xmlns:db</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">http://www.springframework.net/database</span>&quot;<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- Referenced by main application context configuration file --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- Referenciado por archivo de configuración del contexto principal de la aplicación --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">description</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Application Spring / NHibernate</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;/</span><span style="color:#a31515">description</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- Database and NHibernate Configuration --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- Base de datos y configuración de NHibernate --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">db:provider</span><span style="color:#0000ff"> </span><span style="color:#ff0000">id</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">DbProvider</span>&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">                   </span><span style="color:#ff0000">provider</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">MySql.Data.MySqlClient</span>&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">                   </span><span style="color:#ff0000">connectionString</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Server=localhost;Database=dbpam_nhibernate;Uid=root;Pwd=;</span>&quot;<span style="color:#0000ff">/&gt;</span></span></span>
@@ -908,21 +910,21 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">property</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">ExposeTransactionAwareSessionFactory</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">value</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">true</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;/</span><span style="color:#a31515">object</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- transaction manager --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- gestor de transacciones --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">object</span><span style="color:#0000ff"> </span><span style="color:#ff0000">id</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">transactionManager</span>&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        </span><span style="color:#ff0000">type</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Spring.Data.NHibernate.HibernateTransactionManager, Spring.Data.NHibernate32</span>&quot;<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">property</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">DbProvider</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">ref</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">DbProvider</span>&quot;<span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">property</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">SessionFactory</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">ref</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">NHibernateSessionFactory</span>&quot;<span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;/</span><span style="color:#a31515">object</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- Hibernate Template --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- Plantilla Hibernate --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">object</span><span style="color:#0000ff"> </span><span style="color:#ff0000">id</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">HibernateTemplate</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">type</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Spring.Data.NHibernate.Generic.HibernateTemplate</span>&quot;<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">property</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">SessionFactory</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">ref</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">NHibernateSessionFactory</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">property</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">TemplateFlushMode</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">value</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Auto</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">property</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">CacheQueries</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">value</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">true</span>&quot;<span style="color:#0000ff"> /&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;/</span><span style="color:#a31515">object</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     <span style="color:#0000ff">&lt;!-- Data Access Objects --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;!-- Data Objetos de acceso --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;</span><span style="color:#a31515">object</span><span style="color:#0000ff"> </span><span style="color:#ff0000">id</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">pamdao</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">type</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">Pam.Dao.Service.PamDaoSpringNHibernate, pam-dao-spring-nhibernate</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">init-method</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">init</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">destroy-method</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">destroy</span>&quot;<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">        &lt;</span><span style="color:#a31515">property</span><span style="color:#0000ff"> </span><span style="color:#ff0000">name</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">HibernateTemplate</span>&quot;<span style="color:#0000ff"> </span><span style="color:#ff0000">ref</span><span style="color:#0000ff">=</span>&quot;<span style="color:#0000ff">HibernateTemplate</span>&quot;<span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    &lt;/</span><span style="color:#a31515">object</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -930,41 +932,41 @@
 </code></pre></div>
 
 <ul>
-  <li>Las líneas 11–13 configuran la conexión a la base de datos [dbpam_nhibernate]. Incluyen:
+  <li>Las líneas 11-13 configuran la conexión a la base de datos [dbpam_nhibernate]. En ellas se encuentra:
     <ul>
-      <li>el proveedor ADO.NET necesario para la conexión, en este caso el proveedor del SGBD MySQL. Para ello, es necesario incluir el archivo DLL [Mysql.Data] en las referencias del proyecto.
+      <li>el proveedor ADO.NET necesario para la conexión, en este caso el proveedor de SGBD MySQL. Esto implica tener DLL y [Mysql.Data] en las referencias del proyecto.
       </li>
-      <li>la cadena de conexión a la base de datos (servidor, nombre de la base de datos, propietario de la conexión y contraseña)
+      <li>la cadena de conexión a la base de datos (servidor, nombre de la base, propietario de la conexión, su contraseña)
       </li>
     </ul>
   </li>
-  <li>Las líneas 15–29 configuran la <i>SessionFactory</i> de NHibernate, el objeto utilizado para obtener sesiones <i>de NHibernate</i>. Tenga en cuenta que todas las operaciones de la base de datos se realizan dentro de una sesión de NHibernate. En la línea 15, podemos ver que la <i>SessionFactory </i>está implementada por la clase <i>Spring.Data.NHibernate.LocalSessionFactoryObject, </i>que se encuentra en la DLL<i> Spring.Data.NHibernate32</i>.
+  <li>las líneas 15-29 configuran el <i>SessionFactory </i>de NHibernate, el objeto que sirve para obtener sesiones <i>NHibernate</i>. Recordemos que toda operación en la base de datos se realiza dentro de una sesión NHibernate. En la línea 15, se puede ver que <i>SessionFactory </i>está implementado por la clase <i>Spring.Data.NHibernate.LocalSessionFactoryObject </i>se encuentra en DLL <i> Spring.Data.NHibernate32</i>.
   </li>
-  <li>Línea 16: La propiedad <i>DbProvider </i>establece los parámetros de conexión a la base de datos (proveedor ADO.NET y cadena de conexión). Aquí, esta propiedad hace referencia al objeto <i>DbProvider </i>definido anteriormente en las líneas 11–13.
+  <li>línea 16: la propiedad <i>DbProvider </i>establece los parámetros de conexión a la base de datos (proveedor ADO.NET y cadena de conexión). Aquí, esta propiedad hace referencia al objeto <i>DbProvider </i>definido anteriormente en las líneas 11-13.
   </li>
-  <li>Líneas 17-20: Especifican la lista de ensamblados que contienen archivos [*.hbm.xml] que configuran las entidades gestionadas por NHibernate. La línea 19 indica que estos archivos se encontrarán en el ensamblado del proyecto. Tenga en cuenta que este nombre se encuentra en las propiedades del proyecto C#. Tenga en cuenta también que todos los archivos [*.hbm.xml] se han configurado para incluirse en el ensamblado del proyecto.
+  <li>Líneas 17-20: establecen la lista de ensamblados que contienen archivos [*.hbm.xml] que configuran entidades gestionadas por NHibernate. La línea 19 indica que estos archivos se encontrarán en el ensamblado del proyecto. Recordamos que este nombre se encuentra en las propiedades del proyecto C#. Recordamos también que todos los archivos [*.hbm.xml] se han configurado para ser incorporados al ensamblado del proyecto.
   </li>
-  <li>Líneas 22-27: Propiedades específicas de NHibernate.
+  <li>Líneas 22-27: propiedades específicas de NHibernate.
     <ul>
-      <li>Línea 24: El dialecto SQL utilizado será MySQL
+      <li>línea 24: el dialecto SQL utilizado será el de MySQL
       </li>
-      <li>Línea 25: El SQL generado por NHibernate no aparecerá en los registros de la consola. Establecer esta propiedad en <i>true </i>permite ver las sentencias SQL generadas por NHibernate. Esto puede ayudarle a comprender, por ejemplo, por qué una aplicación es lenta al acceder a la base de datos.
+      <li>línea 25: el SQL emitido por NHibernate no aparecerá en los registros de la consola. Establecer esta propiedad en <i>true </i>permite conocer las órdenes SQL emitidas por NHibernate. Esto puede ayudar a comprender, por ejemplo, por qué una aplicación es lenta al acceder a la base de datos.
       </li>
     </ul>
   </li>
-  <li>Línea 28: Establecer la propiedad <i>ExposeTransactionAwareSessionFactory </i>en <i>«true» </i>hará que Spring gestione las anotaciones de gestión de transacciones que se encuentran en el código C#. Volveremos a esto cuando escribamos la clase que implementa la capa [DAO].
+  <li>Línea 28: la propiedad <i>ExposeTransactionAwareSessionFactory </i>establecida en <i>true </i>hará que Spring gestione las anotaciones de gestión de transacciones que se encuentren en el código C#. Volveremos sobre esto cuando escribamos la clase que implementa la capa [dao].
   </li>
-  <li>Las líneas 32–36 definen el gestor de transacciones. Una vez más, este gestor es una clase de Spring procedente del archivo DLL<i> Spring.Data.NHibernate32</i>. Este gestor requiere los parámetros de conexión a la base de datos (línea 34), así como el <i>SessionFactory</i> de NHibernate (línea 35).
+  <li>Las líneas 32-36 definen el gestor de transacciones. Una vez más, este gestor es una clase Spring de la clase DLL <i>Spring.Data.NHibernate32</i>. Este gestor necesita conocer los parámetros de conexión a la base de datos (línea 34), así como <i>SessionFactory </i>de NHibernate (línea 35).
   </li>
-  <li>Las líneas 39-43 definen las propiedades de la clase <i>HibernateTemplate</i>, que también es una clase de Spring. Esta clase se utilizará como clase de utilidades en la clase que implemente la capa [DAO]. Facilita las interacciones con los objetos de NHibernate. Esta clase tiene ciertas propiedades que deben inicializarse:
+  <li>Las líneas 39-43 definen las propiedades de la clase <i>HibernateTemplate</i>, que también es una clase de Spring. Esta clase se utilizará como clase de utilidades en la clase que implementa la capa [dao]. Facilita las interacciones con los objetos NHibernate. Esta clase tiene ciertas propiedades que hay que inicializar:
     <ul>
-      <li>línea 40: la clase <i>SessionFactory</i> de NHibernate
+      <li>línea 40: la propiedad <i>SessionFactory </i>de NHibernate
       </li>
-      <li>línea 41: la propiedad <i>TemplateFlushMode </i>establece el modo de sincronización del contexto de persistencia de NHibernate con la base de datos. El modo <i>Auto </i>garantiza que la sincronización se produzca:
+      <li>línea 41: la propiedad <i>TemplateFlushMode </i>establece el modo de sincronización del contexto de persistencia NHibernate con la base de datos. El modo <i>Auto </i>hace que se produzca la sincronización:
         <ul>
           <li>al final de una transacción
           </li>
-          <li>antes de una operación <i>SELECT</i>
+          <li>antes de una operación <i>select</i>
           </li>
         </ul>
       </li>
@@ -972,18 +974,18 @@
       </li>
     </ul>
   </li>
-  <li>Las líneas 46-48 definen la clase de implementación para la capa [dao]
+  <li>las líneas 46-48 definen la clase de implementación de la capa [dao]
     <ul>
-      <li>línea 46: la capa [dao] será implementada por la clase [PamdaoSpringNHibernate] en el DLL [pam-dao-spring-nhibernate]. Una vez instanciada la clase, se ejecutará inmediatamente el método <i>init</i> de la clase. Cuando se cierre el contenedor Spring, se ejecutará el método <i>destroy</i> de la clase.
+      <li>línea 46: la capa [dao] será implementada por la clase [PamdaoSpringNHibernate] de DLL [pam-dao-spring-nhibernate]. Tras la instanciación de la clase, se ejecutará inmediatamente el método <i>init </i>de la clase. Al cerrarse el contenedor Spring, se ejecutará el método <i>destroy </i>de la clase.
       </li>
-      <li>Línea 47: La clase [PamDaoSpringNHibernate] tendrá una propiedad <i>HibernateTemplate </i>que se inicializará con la propiedad <i>HibernateTemplate </i>de la línea 39.
+      <li>Línea 47: la clase [PamDaoSpringNHibernate] tendrá una propiedad <i>HibernateTemplate </i>que se inicializará con la propiedad <i>HibernateTemplate </i>de la línea 39.
       </li>
     </ul>
   </li>
 </ul>
-<p><a id="refheading1885261168461456"></a></p>
+<p><span id="refheading1885261168461456" name="refheading1885261168461456" class="odt-bookmark-anchor"></span></p>
 <h3 id="215-implementacion-de-la-capa-dao">2.1.5. <span style="color: #4f81bd">Implementación de la capa [dao]</span></h3>
-<p><a id="refheading2522241168461456"></a></p>
+<p><span id="refheading2522241168461456" name="refheading2522241168461456" class="odt-bookmark-anchor"></span></p>
 <h4 id="2151-el-esqueleto-de-la-clase-de-implementacion">2.1.5.1. <span style="color: #4f81bd">El esqueleto de la clase de implementación</span></h4>
 <p>La interfaz [IPamDao] es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
@@ -991,34 +993,34 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span> Pam.Dao.Service {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">public</span> <span style="color:#0000ff">interface</span> <span style="color:#2b91af">IPamDao</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// list of all employee identities </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // lista de todas las identidades de los empleados </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#2b91af">Employe</span>[] GetAllIdentitesEmployes();</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// an individual employee with benefits </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // un empleado privado con beneficios </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#2b91af">Employe</span> GetEmploye(<span style="color:#0000ff">string</span> ss);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// list of all contributions </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // lista de todos los cotisations </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#2b91af">Cotisations</span> GetCotisations();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>Línea 1: Importamos el espacio de nombres para las entidades de la capa [dao].
+  <li>línea 1: se importa el espacio de nombres de las entidades de la capa [dao].
   </li>
-  <li>Línea 3: La capa [dao] se encuentra en el espacio de nombres [Pam.Dao.Service]. Los elementos del espacio de nombres [Pam.Dao.Entities] pueden crearse en múltiples instancias. Los elementos del espacio de nombres [Pam.Dao.Service] se crean como una única instancia (singleton). Esto es lo que justificó la elección de los nombres de los espacios de nombres.
+  <li>línea 3: la capa [dao] se encuentra en el espacio de nombres [Pam.Dao.Service]. Los elementos del espacio de nombres [Pam.Dao.Entites] pueden crearse en varias instancias. Los elementos del espacio de nombres [Pam.Dao.Service] se crean en una única instancia (singleton). Esto es lo que ha justificado la elección de los nombres de los espacios de nombres.
   </li>
-  <li>Línea 4: La interfaz se denomina [IPamDao]. Define tres métodos:
+  <li>línea 4: la interfaz se llama [IPamDao]. Define tres métodos:
     <ul>
-      <li>Línea 6: [GetAllIdentitesEmployes] devuelve una matriz de objetos de tipo [Employe] que representa la lista de proveedores de cuidado infantil en un formato simplificado (apellido, nombre, SS).
+      <li>línea 6, [GetAllIdentitesEmployes] devuelve una matriz de objetos de tipo [Employe] que representa la lista de cuidadoras infantiles en un formato simplificado (apellidos, nombre, SS).
       </li>
-      <li>Línea 8: [GetEmploye] devuelve un objeto [Employe]: el empleado con el número de la Seguridad Social pasado como parámetro al método, junto con las prestaciones asociadas a su categoría salarial.
+      <li>línea 8, [GetEmploye] devuelve un objeto [Employe]: el empleado cuyo número de la Seguridad Social se ha pasado como parámetro al método, junto con las prestaciones relacionadas con su índice.
       </li>
-      <li>Línea 10: [GetCotisations] devuelve el objeto [Cotisations], que encapsula los tipos de las distintas cotizaciones a la seguridad social que se deducirán del salario bruto.
+      <li>Línea 10, [GetCotisations] devuelve el objeto [Cotisations] que encapsula los tipos de las diferentes cotizaciones sociales que deben deducirse del salario bruto.
       </li>
     </ul>
   </li>
 </ul>
 
-<p>El esqueleto de la clase de implementación para esta interfaz utilizando Spring/NHibernate podría ser el siguiente:</p>
+<p>El esqueleto de la clase de implementación de esta interfaz con el soporte Spring / NHibernate podría ser el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> System;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> System.Collections;</span></span>
@@ -1029,36 +1031,36 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span> Pam.Dao.Service {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">public</span> <span style="color:#0000ff">class</span> <span style="color:#2b91af">PamDaoSpringNHibernate</span> : <span style="color:#2b91af">HibernateDaoSupport</span>, <span style="color:#2b91af">IPamDao</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// private fields </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // campos privados </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">private</span> <span style="color:#2b91af">Cotisations</span> cotisations;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">private</span> <span style="color:#2b91af">Employe</span>[] employes;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// init </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // init </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        [<span style="color:#2b91af">Transaction</span>(ReadOnly = <span style="color:#0000ff">true</span>)]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> init() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// delete object</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // borrar objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> destroy() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">if</span> (HibernateTemplate.SessionFactory != <span style="color:#0000ff">null</span>) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                HibernateTemplate.SessionFactory.Close();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// list of all employee identities</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // lista de todas las identidades de los empleados</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#2b91af">Employe</span>[] GetAllIdentitesEmployes() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">return</span> employes;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// an individual employee with benefits </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // un empleado privado con beneficios </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        [<span style="color:#2b91af">Transaction</span>(ReadOnly = <span style="color:#0000ff">true</span>)]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#2b91af">Employe</span> GetEmploye(<span style="color:#0000ff">string</span> ss) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">....</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// list of contributions </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // lista de cotisations </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#2b91af">Cotisations</span> GetCotisations() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">return</span> cotisations;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
@@ -1067,7 +1069,7 @@
 </code></pre></div>
 
 <ul>
-  <li>Línea 9: La clase [PamDaoSpringNHibernate] implementa correctamente la interfaz de la capa [dao] [IPamDao]. También deriva de la clase de Spring [HibernateDaoSupport]. Esta clase tiene una propiedad [HibernateTemplate] que se inicializa mediante la configuración de Spring que se ha establecido (línea 2 más abajo):
+  <li>línea 9: la clase [PamDaoSpringNHibernate] implementa correctamente la interfaz de la capa [dao] [IPamDao]. También deriva de la clase Spring [HibernateDaoSupport]. Esta clase tiene una propiedad [HibernateTemplate] que se inicializa mediante la configuración de Spring que se ha realizado (línea 2 a continuación):
   </li>
 </ul>
 
@@ -1078,99 +1080,99 @@
 </code></pre></div>
 
 <ul>
-  <li>En la línea 1 anterior, vemos que la definición del objeto [pamdao] especifica que los métodos <i>init </i>y <i>destroy </i>de la clase [PamDaoSpringNHibernate] deben ejecutarse en momentos específicos. Estos dos métodos están efectivamente presentes en la clase, en las líneas 16 y 21.
+  <li>En la línea 1 anterior, vemos que la definición del objeto [pamdao] indica que los métodos <i>init </i>y <i>destroy </i>de la clase [PamDaoSpringNHibernate] deben ejecutarse en momentos concretos. Estos dos métodos están presentes en la clase en las líneas 16 y 21.
   </li>
-  <li>Líneas 15 y 34: anotaciones que garantizan que el método anotado se ejecutará dentro de una transacción. El atributo <i>ReadOnly=true </i>indica que la transacción es de solo lectura. El método ejecutado dentro de la transacción puede lanzar una excepción. En este caso, Spring revierte automáticamente la transacción. Esta anotación elimina la necesidad de gestionar una transacción dentro del método.
+  <li>Líneas 15 y 34: anotaciones que hacen que el método anotado se ejecute en una transacción. El atributo <i>ReadOnly=true </i>indica que la transacción es de solo lectura. El método que se ejecuta en la transacción puede lanzar una excepción. En ese caso, Spring realiza un <i>rollback </i>automático de la transacción. Esta anotación elimina la necesidad de gestionar una transacción dentro del método.
   </li>
-  <li>Línea 16: Spring ejecuta el método <i>init </i>inmediatamente después de instanciar la clase. Veremos que su propósito es inicializar los campos privados de las líneas 11 y 12. Se ejecutará dentro de una transacción (línea 15).
+  <li>Línea 16: Spring ejecuta el método <i>init </i>inmediatamente después de la instanciación de la clase. Veremos que su objetivo es inicializar los campos privados de las líneas 11 y 12. Se ejecutará en una transacción (línea 15).
   </li>
   <li>Los métodos de la interfaz [IPamDao] se implementan en las líneas 28, 35 y 40.
   </li>
-  <li>Líneas 28-30: El método [GetAllIdentitesEmployes] simplemente devuelve el atributo de la línea 12, que fue inicializado por el método <i>init</i>.
+  <li>Líneas 28-30: el método [GetAllIdentitesEmployes] se limita a devolver el atributo de la línea 12 inicializado por el método <i>init</i>.
   </li>
-  <li>Líneas 40-42: El método [GetCotisations] simplemente devuelve el atributo de la línea 11, que fue inicializado por el método <i>init</i>.
+  <li>Líneas 40-42: el método [GetCotisations] se limita a devolver el atributo de la línea 11 inicializado por el método <i>init</i>.
   </li>
 </ul>
 
-<p><a id="refheading2522261168461456"></a></p>
-<h4 id="2152-metodos-utiles-de-la-clase-hibernatetemplate">2.1.5.2. <span style="color: #4f81bd"><strong><em><span style="color: #4f81bd">Métodos útiles de la clase HibernateTemplate</span></em></strong></span></h4>
+<p><span id="refheading2522261168461456" name="refheading2522261168461456" class="odt-bookmark-anchor"></span></p>
+<h4 id="2152-metodos-utiles-de-la-clase-hibernatetemplate">2.1.5.2. <span style="color: #4f81bd">Métodos útiles de la clase HibernateTemplate</span></h4>
 <p>Utilizaremos los siguientes métodos de la clase <em>HibernateTemplate</em>:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>IList&lt;T&gt; Find&lt;T&gt;(string hql_query)
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>IList&lt;T&gt; Find&lt;T&gt;(string requete_hql)
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">ejecuta la consulta HQL y devuelve una lista de objetos de tipo T</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>IList&lt;T&gt; Find&lt;T&gt;(string hql_query, object[])
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ejecuta la consulta HQL y devuelve una lista de objetos de tipo T</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>IList&lt;T&gt; Find&lt;T&gt;(string requete_hql, object[])
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">ejecuta una consulta HQL parametrizada por ?. Los valores de estos parámetros se proporcionan mediante la matriz de objetos.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ejecuta una consulta HQL parametrizada mediante ?. Los valores de estos parámetros son proporcionados por la tabla de objetos.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>IList&lt;T&gt; LoadAll&lt;T&gt;()
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">devuelve todas las entidades de tipo <i>T</i></div></td></tr></table>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">devuelve todas las entidades de tipo <i>T</i></div></td></tr></table>
 
-<p>Hay otros métodos útiles que no tendremos ocasión de utilizar, pero que permiten recuperar, guardar, actualizar y eliminar entidades:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
+<p>Existen otros métodos útiles que no tendremos ocasión de utilizar y que permiten buscar, guardar, actualizar y eliminar entidades:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>T Load&lt;T&gt;(object id)
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Añade la entidad de tipo T con la clave principal <i>id </i>a la sesión de NHibernate.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">void</span><span class="w"> </span><span class="n">SaveOrUpdate</span><span class="p">(</span><span class="k">object</span><span class="w"> </span><span class="n">entity</span><span class="p">)</span>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">introduce en la sesión NHibernate la entidad de tipo T con la clave primaria <i>id</i>.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">void</span><span class="w"> </span><span class="n">SaveOrUpdate</span><span class="p">(</span><span class="k">object</span><span class="w"> </span><span class="n">entité</span><span class="p">)</span>
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Inserta (INSERT) o actualiza (UPDATE) el objeto <i>de entidad </i>dependiendo de si tiene una clave principal (UPDATE) o no (INSERT). La ausencia de una clave principal se puede configurar utilizando el atributo `<i>unsaved-values` </i>en el archivo de configuración de la entidad. Tras la operación<i> `SaveOrUpdate`</i>, el objeto <i>de entidad </i>se encuentra en la sesión de NHibernate.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="ow">void</span><span class="w"> </span><span class="nx">Delete</span><span class="p">(</span><span class="nx">object</span><span class="w"> </span><span class="nx">entity</span><span class="p">)</span>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">inserta (INSERT) o actualiza (UPDATE) el objeto <i>entidad </i>dependiendo de si este tiene una clave primaria (UPDATE) o no (INSERT). La ausencia de clave primaria se puede configurar mediante el atributo <i>unsaved-values </i>del archivo de configuración de la entidad. Tras la operación <i>SaveOrUpdate</i>, el objeto <i>entidad </i>se encuentra en la sesión NHibernate.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="ow">void</span><span class="w"> </span><span class="nx">Delete</span><span class="p">(</span><span class="nx">object</span><span class="w"> </span><span class="nx">entité</span><span class="p">)</span>
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Elimina el objeto <i>de entidad </i>de la sesión de NHibernate.</div></td></tr></table>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">elimina el objeto <i>de entidad </i>de la sesión NHibernate.</div></td></tr></table>
 
-<p><a id="refheading2522281168461456"></a></p>
+<p><span id="refheading2522281168461456" name="refheading2522281168461456" class="odt-bookmark-anchor"></span></p>
 <h4 id="2153-implementacion-del-metodo-init">2.1.5.3. <span style="color: #4f81bd">Implementación del método init</span></h4>
-<p>El método <em>init</em> de la clase [PamDaoSpringNHibernate] es, por configuración, el método que se ejecuta después de que Spring instancie la clase. Su finalidad es almacenar en caché localmente las identidades simplificadas de los empleados (apellidos, nombre, número de la Seguridad Social) y las tasas de cotización. Su código podría ser el siguiente.</p>
+<p>El método <em>init</em> de la clase [PamDaoSpringNHibernate] es, por configuración, el método que se ejecuta tras la instanciación de la clase por parte de Spring. Su objetivo es almacenar en caché local las identidades simplificadas de los empleados (nombre, apellidos, SS) y las tarifas de cotisations. Su código podría ser el siguiente.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content">[<span style="color:#2b91af">Transaction</span>(ReadOnly = <span style="color:#0000ff">true</span>)]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> init() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">try</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// retrieve the simplified list of employees</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // recuperar la lista simplificada de empleados</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">IList</span>&lt;<span style="color:#0000ff">object</span>[]&gt; lignes = HibernateTemplate.Find&lt;<span style="color:#0000ff">object</span>[]&gt;(<span style="color:#a31515">&quot;select e.SS,e.Nom,e.Prenom from Employe e&quot;</span>);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// we put it in a table</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // lo ponemos en una tabla</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                employes = <span style="color:#0000ff">new</span> <span style="color:#2b91af">Employe</span>[lignes.Count];</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">int</span> i = 0;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">foreach</span> (<span style="color:#0000ff">object</span>[] ligne <span style="color:#0000ff">in</span> lignes) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                    employes[i] = <span style="color:#0000ff">new</span> <span style="color:#2b91af">Employe</span>() { SS = ligne[0].ToString(), Nom = ligne[1].ToString(), Prenom = ligne[2].ToString() };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                    i++;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// we put the contribution rates in a </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // ponemos las tasas cotisations en un </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                cotisations = (HibernateTemplate.LoadAll&lt;<span style="color:#2b91af">Cotisations</span>&gt;())[0];</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            } <span style="color:#0000ff">catch</span> (<span style="color:#2b91af">Exception</span> ex) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000">// on transforme l&#x27;exception </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // transformamos la excepción </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">throw</span> <span style="color:#0000ff">new</span> <span style="color:#2b91af">PamException</span>(<span style="color:#0000ff">string</span>.Format(<span style="color:#a31515">&quot;Erreur d&#x27;accès à la BD : [{0}]&quot;</span>, ex.ToString()), 43);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 </code></pre></div>
 
 <ul>
-  <li>línea 5: Se ejecuta una consulta HQL. Recupera los campos SS, LastName y FirstName de todas las entidades <i>Employee</i>. Devuelve una lista de objetos. Si hubiéramos solicitado el registro completo de Employee utilizando «select e from Employee e», habríamos recuperado una lista de objetos de tipo <i>Employee</i>.
+  <li>línea 5: se ejecuta una consulta HQL. Solicita los campos SS, Apellido y Nombre de todas las entidades <i>Empleado</i>. Devuelve una lista de objetos. Si se hubiera solicitado toda la información del empleado en forma de «select e from Empleado e», se habría obtenido una lista de objetos de tipo <i>Empleado</i>.
   </li>
-  <li>Líneas 7-12: esta lista de objetos se copia en una matriz de objetos de tipo <i>«Employee</i>».
+  <li>líneas 7-12: esta lista de objetos se copia en una matriz de objetos de tipo <i>Empleado</i>.
   </li>
-  <li>Línea 14: Recuperamos la lista de todas las entidades de tipo <i>Contributions</i>. Sabemos que esta lista solo tiene un elemento. Por lo tanto, recuperamos el primer elemento de la lista para obtener las tasas de contribución.
+  <li>línea 14: se solicita la lista de todas las entidades de tipo <i>Cotisations</i>. Sabemos que esta lista solo tiene un elemento. Por lo tanto, recuperamos el primer elemento de la lista para obtener las tasas de cotisations.
   </li>
   <li>Las líneas 7 y 14 inicializan los dos campos privados de la clase.
   </li>
 </ul>
 
-<p><a id="refheading2522301168461456"></a></p>
-<h4 id="2154-implementacion-del-metodo-getemployee">2.1.5.4. <span style="color: #4f81bd">Implementación del método GetEmployee</span></h4>
-<p>El método <em>GetEmployee</em> debe devolver la entidad Employee con un SSN dado. Su código podría ser el siguiente:</p>
+<p><span id="refheading2522301168461456" name="refheading2522301168461456" class="odt-bookmark-anchor"></span></p>
+<h4 id="2154-implementacion-del-metodo-getemploye">2.1.5.4. <span style="color: #4f81bd">Implementación del método GetEmploye</span></h4>
+<p>El método <em>GetEmploye</em> debe devolver la entidad Empleado con un n.º SS dado. Su código podría ser el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content">[<span style="color:#2b91af">Transaction</span>(ReadOnly = <span style="color:#0000ff">true</span>)]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#2b91af">Employe</span> GetEmploye(<span style="color:#0000ff">string</span> ss) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#2b91af">IList</span>&lt;<span style="color:#2b91af">Employe</span>&gt; employés = <span style="color:#0000ff">null</span>;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">try</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// request</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // solicitar</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                employés = HibernateTemplate.Find&lt;<span style="color:#2b91af">Employe</span>&gt;(<span style="color:#a31515">&quot;select e from Employe e where e.SS=?&quot;</span>, <span style="color:#0000ff">new</span> <span style="color:#0000ff">object</span>[]{ss});</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            } <span style="color:#0000ff">catch</span> (<span style="color:#2b91af">Exception</span> ex) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000">// on transforme l&#x27;exception </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // transformamos la excepción </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">throw</span> <span style="color:#0000ff">new</span> <span style="color:#2b91af">PamException</span>(<span style="color:#0000ff">string</span>.Format(<span style="color:#a31515">&quot;Erreur d&#x27;accès à la BD lors de la demande de l&#x27;employé de n° ss [{0}] : [{1}]&quot;</span>, ss, ex.ToString()), 41);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">             <span style="color:#008000">// has an employee been recovered? </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            // ¿se ha recuperado a un empleado? </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">if</span> (employés.Count == 0) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// we report the fact </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // informamos del hecho </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">throw</span> <span style="color:#0000ff">new</span> <span style="color:#2b91af">PamException</span>(<span style="color:#0000ff">string</span>.Format(<span style="color:#a31515">&quot;L&#x27;employé de n° ss [{0}] n&#x27;existe pas&quot;</span>, ss), 42);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            } <span style="color:#0000ff">else</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">return</span> employés[0];</span></span>
@@ -1179,44 +1181,44 @@
 </code></pre></div>
 
 <ul>
-  <li>línea 6: recupera la lista de empleados con un número de la Seguridad Social determinado
+  <li>línea 6: obtiene la lista de empleados con un número SS determinado
   </li>
-  <li>línea 12: normalmente, si el empleado existe, deberíamos obtener una lista con un elemento
+  <li>línea 12: normalmente, si el empleado existe, se debe obtener una lista con un solo elemento
   </li>
-  <li>línea 14: si no es así, lanza una excepción
+  <li>línea 14: si no es así, se lanza una excepción
   </li>
-  <li>línea 16: si es así, devuelve el primer empleado de la lista
+  <li>línea 16: si es así, se devuelve el primer empleado de la lista
   </li>
 </ul>
-<p><a id="refheading1885281168461456"></a></p>
-<h2 id="22-pruebas-de-la-capa-dao">2.2. <span style="color: #4f81bd">Pruebas de la capa [DAO]</span></h2>
-<p><a id="refheading1885301168461456"></a></p>
+<p><span id="refheading1885281168461456" name="refheading1885281168461456" class="odt-bookmark-anchor"></span></p>
+<h2 id="22-pruebas-de-la-capa-dao">2.2. <span style="color: #4f81bd">Pruebas de la capa [dao]</span></h2>
+<p><span id="refheading1885301168461456" name="refheading1885301168461456" class="odt-bookmark-anchor"></span></p>
 <h3 id="221-el-proyecto-de-visual-studio">2.2.1. <span style="color: #4f81bd">El proyecto de Visual Studio</span></h3>
-<p>El proyecto de Visual Studio ya se ha presentado. A modo de recordatorio:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000007220000023BDAB3C604.png" width="680" height="213" style="display:inline-block; margin:4px;width:17.997cm;height:5.629cm;" class="odt-zoomable" data-zoom-src="images/10000000000007220000023BDAB3C604.png" /></td></tr></table>
+<p>El proyecto de Visual Studio ya se ha presentado. Recordemos:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007220000023BDAB3C604.png" width="680" height="213" style="display:inline-block; margin:4px;width:17.997cm;height:5.627cm;" class="odt-zoomable" data-zoom-src="images/10000000000007220000023BDAB3C604.png" /></td></tr></table>
 
 <ul>
-  <li>en [1], el proyecto en su conjunto
+  <li>en [1], el proyecto en su totalidad
   </li>
-  <li>en [2], las distintas clases del proyecto. La carpeta [tests] contiene una prueba de consola [Main.cs] y una prueba unitaria [NUnit.cs].
+  <li>en [2], las diferentes clases del proyecto. La carpeta [tests] contiene una prueba de consola [Main.cs] y una prueba unitaria [NUnit.cs].
   </li>
   <li>en [3], se compila el programa [Main.cs].
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000049E000001B908870843.png" width="591" height="220" style="display:inline-block; margin:4px;width:15.637cm;height:5.833cm;" class="odt-zoomable" data-zoom-src="images/100000000000049E000001B908870843.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000049E000001B908870843.png" width="591" height="221" style="display:inline-block; margin:4px;width:15.637cm;height:5.835cm;" class="odt-zoomable" data-zoom-src="images/100000000000049E000001B908870843.png" /></td></tr></table>
 
 <ul>
-  <li>En [4], el archivo [NUnit.cs] no se genera.
+  <li>En [4], no se genera el archivo [NUnit.cs].
   </li>
-  <li>El proyecto es una aplicación de consola. La clase que se ejecuta es la especificada en [5], la clase del archivo [Main.cs].
+  <li>El proyecto es una aplicación de consola. La clase ejecutada es la especificada en [5], la clase del archivo [Main.cs].
   </li>
 </ul>
 
-<p><a id="refheading1885321168461456"></a></p>
+<p><span id="refheading1885321168461456" name="refheading1885321168461456" class="odt-bookmark-anchor"></span></p>
 <h3 id="222-el-programa-de-prueba-de-consola-maincs">2.2.2. <span style="color: #4f81bd">El programa de prueba de consola [Main.cs]</span></h3>
 <p>El programa de prueba [Main.cs] se ejecuta en la siguiente arquitectura:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000006C700000150295F2606.png" width="680" height="132" style="display:inline-block; margin:4px;width:17.997cm;height:3.485cm;" class="odt-zoomable" data-zoom-src="images/10000000000006C700000150295F2606.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006C700000150295F2606.png" width="680" height="132" style="display:inline-block; margin:4px;width:17.997cm;height:3.484cm;" class="odt-zoomable" data-zoom-src="images/10000000000006C700000150295F2606.png" /></td></tr></table>
 
 <p>Se encarga de probar los métodos de la interfaz [IPamDao]. Un ejemplo básico podría ser el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
@@ -1229,24 +1231,24 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">public</span> <span style="color:#0000ff">class</span> <span style="color:#2b91af">MainPamDaoTests</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">static</span> <span style="color:#0000ff">void</span> Main() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">try</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// layer instantiation [dao]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // capa de instanciación [dao]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">IPamDao</span> pamDao = (<span style="color:#2b91af">IPamDao</span>)<span style="color:#2b91af">ContextRegistry</span>.GetContext().GetObject(<span style="color:#a31515">&quot;pamdao&quot;</span>);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// list of employee identities </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // lista de identidades de los empleados </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">foreach</span> (<span style="color:#2b91af">Employe</span> Employe <span style="color:#0000ff">in</span> pamDao.GetAllIdentitesEmployes()) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                    <span style="color:#2b91af">Console</span>.WriteLine(Employe.ToString());</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// an employee with benefits </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // un empleado con beneficios </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">Console</span>.WriteLine(<span style="color:#a31515">&quot;------------------------------------&quot;</span>);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">Console</span>.WriteLine(pamDao.GetEmploye(<span style="color:#a31515">&quot;254104940426058&quot;</span>));</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">Console</span>.WriteLine(<span style="color:#a31515">&quot;------------------------------------&quot;</span>);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// list of contributions </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // lista de cotisations </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">Cotisations</span> cotisations = pamDao.GetCotisations();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">Console</span>.WriteLine(cotisations.ToString());</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            } <span style="color:#0000ff">catch</span> (<span style="color:#2b91af">Exception</span> ex) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                 <span style="color:#008000">// exception display </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                // visualización de excepciones </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#2b91af">Console</span>.WriteLine(ex.ToString());</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">             <span style="color:#008000">//break </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            //romper </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#2b91af">Console</span>.ReadLine();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
@@ -1254,18 +1256,18 @@
 </code></pre></div>
 
 <ul>
-  <li>Línea 11: Solicitamos a Spring una referencia a la capa [dao].
+  <li>línea 11: se solicita a Spring una referencia sobre la capa [dao].
   </li>
-  <li>líneas 13–15: probamos el método [GetAllEmployeeIDs] de la interfaz [IPamDao]
+  <li>líneas 13-15: prueba del método [GetAllIdentitesEmployes] de la interfaz [IPamDao]
   </li>
-  <li>Línea 18: probamos el método [GetEmployee] de la interfaz [IPamDao]
+  <li>línea 18: prueba del método [GetEmploye] de la interfaz [IPamDao]
   </li>
   <li>línea 21: prueba del método [GetCotisations] de la interfaz [IPamDao]
   </li>
 </ul>
 
-<p><em>Spring</em>, <em>NHibernate</em> y <em>log4net</em> se configuran a través del archivo [<a id="appconfig-pam-dao-nhibernate1"></a> App.config] descrito en la sección<a href="#appconfig-metier-dao-springnhibernate"><u><span style="color: #0563c1"> 2.1.4.1</span></u></a>.</p>
-<p>Al ejecutar el programa con la base de datos descrita en la sección<a href="#bd-mysql-nhibernate"><u><span style="color: #0563c1"> 1.2,</span></u></a> se obtiene la siguiente salida en la consola:</p>
+<p><em>Spring</em>, <em>NHibernate</em> y <em>log4net</em> se configuran mediante el archivo [App.config]<span id="appconfig-pam-dao-nhibernate1" name="appconfig-pam-dao-nhibernate1" class="odt-bookmark-anchor"></span> analizado en el apartado<a href="#appconfig-metier-dao-springnhibernate"><u><span style="color: #0563c1"> 2.1.4.1</span></u></a>.</p>
+<p>La ejecución realizada con la base de datos descrita en el apartado<a href="introduccion-al-orm-nhibernate.html#bd-mysql-nhibernate"><u><span style="color: #0563c1"> 1.2</span></u></a> da el siguiente resultado en la consola:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">1</a></span>
 <span class="normal"><a href="#__codelineno-6-2">2</a></span>
 <span class="normal"><a href="#__codelineno-6-3">3</a></span>
@@ -1279,32 +1281,32 @@
 <a id="__codelineno-6-6" name="__codelineno-6-6"></a>[3,49,6,15,9,39,7,88]
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>líneas 1-2: los 2 empleados de tipo [Employee] con solo la información [SS, Apellido, Nombre]
+  <li>líneas 1-2: los 2 empleados de tipo [Employe] con la única información [SS, Nom, Prenom]
   </li>
-  <li>línea 4: el empleado de tipo [Employee] con número de la Seguridad Social [254104940426058]
+  <li>línea 4: el empleado de tipo [Employe] con el n.º de la Seguridad Social [254104940426058]
   </li>
-  <li>línea 5: tasas de cotización
+  <li>línea 5: las tasas de cotisations
   </li>
 </ul>
-<p><a id="refheading1885341168461456"></a></p>
+<p><span id="refheading1885341168461456" name="refheading1885341168461456" class="odt-bookmark-anchor"></span></p>
 <h3 id="223-pruebas-unitarias-con-nunit">2.2.3. <span style="color: #4f81bd">Pruebas unitarias con NUnit</span></h3>
-<p>Ahora pasaremos a una prueba unitaria con NUnit. El proyecto de Visual Studio para la capa [dao] evolucionará de la siguiente manera:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000007BD0000027A69148EF6.png" width="680" height="218" style="display:inline-block; margin:4px;width:17.997cm;height:5.761cm;" class="odt-zoomable" data-zoom-src="images/10000000000007BD0000027A69148EF6.png" /></td></tr></table>
+<p>Pasamos ahora a una prueba unitaria NUnit. El proyecto de Visual Studio de la capa [dao] evolucionará de la siguiente manera:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007BD0000027A69148EF6.png" width="680" height="218" style="display:inline-block; margin:4px;width:17.997cm;height:5.759cm;" class="odt-zoomable" data-zoom-src="images/10000000000007BD0000027A69148EF6.png" /></td></tr></table>
 
 <ul>
-  <li>en [1], el programa de prueba [NUnit.cs]
+  <li>a [1], el programa de prueba [NUnit.cs]
   </li>
-  <li>en [2,3], el proyecto generará una DLL llamada [pam-dao-spring-nhibernate.dll]
+  <li>a [2,3], el proyecto generará un DLL denominado [pam-dao-spring-nhibernate.dll]
   </li>
-  <li>en [4], la referencia a la DLL del marco de trabajo de NUnit: [nunit.framework.dll]
+  <li>en [4], la referencia a DLL del marco NUnit: [nunit.framework.dll]
   </li>
-  <li>en [5], la clase [Main.cs] no se incluirá en la DLL [pam-dao-spring-nhibernate]
+  <li>en [5], la clase [Main.cs] no se incluirá en DLL [pam-dao-spring-nhibernate]
   </li>
-  <li>en [6], la clase [NUnit.cs] se incluirá en la DLL [pam-dao-spring-nhibernate]
+  <li>en [6], la clase [NUnit.cs] se incluirá en DLL [pam-dao-spring-nhibernate]
   </li>
 </ul>
 
-<p>La clase de prueba de NUnit es la siguiente:</p>
+<p>La clase de prueba NUnit es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> System.Collections;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> NUnit.Framework;</span></span>
@@ -1318,16 +1320,16 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    [TestFixture]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">public</span> <span style="color:#0000ff">class</span> <span style="color:#2b91af">NunitPamDao</span> : AssertionHelper {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// the [dao] layer to be tested </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // la capa [dao] que se va a comprobar </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">private</span> IPamDao pamDao = <span style="color:#0000ff">null</span>;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// manufacturer </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // fabricante </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> NunitPamDao() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">             <span style="color:#008000">// layer instantiation [dao]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            // capa de instanciación [dao]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            pamDao = (IPamDao)ContextRegistry.GetContext().GetObject(<span style="color:#a31515">&quot;pamdao&quot;</span>);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#008000">// init </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        // init </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        [SetUp]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> Init() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
@@ -1335,13 +1337,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        [Test]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> GetAllIdentitesEmployes() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">             <span style="color:#008000">// audit no. of employees </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            // auditoría número de empleados </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            Expect(2, EqualTo(pamDao.GetAllIdentitesEmployes().Length));</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        [Test]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> GetCotisations() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">             <span style="color:#008000">// checking contribution rates </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            // tasa de verificación de cotisations </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            Cotisations cotisations = pamDao.GetCotisations();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            Expect(3.49, EqualTo(cotisations.CsgRds).Within(1E-06));</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            Expect(6.15, EqualTo(cotisations.Csgd).Within(1E-06));</span></span>
@@ -1351,7 +1353,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        [Test]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> GetEmployeIdemnites() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">             <span style="color:#008000">// individual verification </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            // control de personas </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            Employe employe1 = pamDao.GetEmploye(<span style="color:#a31515">&quot;254104940426058&quot;</span>);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            Employe employe2 = pamDao.GetEmploye(<span style="color:#a31515">&quot;260124402111742&quot;</span>);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            Expect(<span style="color:#a31515">&quot;Jouveinal&quot;</span>, EqualTo(employe1.Nom));</span></span>
@@ -1362,7 +1364,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        [Test]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">public</span> <span style="color:#0000ff">void</span> GetEmployeIdemnites2() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">             <span style="color:#008000">// non-existent individual verification </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            // verificación individual inexistente </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">bool</span> erreur = <span style="color:#0000ff">false</span>;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">try</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                Employe employe1 = pamDao.GetEmploye(<span style="color:#a31515">&quot;xx&quot;</span>);</span></span>
@@ -1376,56 +1378,57 @@
 </code></pre></div>
 
 <ul>
-  <li>línea 11: la clase tiene el atributo [<i>TestFixture</i>], lo que la convierte en una clase de prueba [NUnit]. 
+  <li>línea 11: la clase tiene el atributo [TestFixture], lo que la convierte en una clase de prueba [NUnit]. 
   </li>
-  <li>línea 12: la clase deriva de la clase de utilidades <i>AssertionHelper </i>del marco <i>NUnit </i>(a partir de la versión 2.4.6).
+  <li>línea 12: la clase deriva de la clase de utilidades <i>AssertionHelper </i>del marco <i>NUnit </i>(a partir de la versión 2.4.6 de version).
   </li>
-  <li>línea 14: el campo privado [pamDao] es una instancia de la interfaz que proporciona acceso a la capa [dao]. Tenga en cuenta que el tipo de este campo es una <b>interfaz</b>, no una <b>clase</b>. Esto significa que la instancia [pamDao] solo hace accesibles los métodos, concretamente los de la interfaz [IPamDao].
+  <li>línea 14: el campo privado [pamDao] es una instancia de la interfaz de acceso a la capa [dao]. Cabe señalar que el tipo de este campo es una <b>interfaz </b>y no una <b>clase</b>. Esto significa que la instancia [pamDao] solo da acceso a métodos, concretamente a los de la interfaz [IPamDao].
   </li>
-  <li>Los métodos probados en la clase son aquellos con el atributo [<i>Test</i>]. Para todos estos métodos, el proceso de prueba es el siguiente:
+  <li>Los métodos probados en la clase son aquellos que tienen el atributo [Test]. Para todos estos métodos, el proceso de prueba es el siguiente:
     <ul>
-      <li>Primero se ejecuta el método con el atributo [<i>SetUp</i>]. Se utiliza para preparar los recursos (conexiones de red, conexiones a bases de datos, etc.) necesarios para la prueba.
+      <li>en primer lugar, se ejecuta el método que tiene el atributo [SetUp]. Este sirve para preparar los recursos (conexiones de red, conexiones a bases de datos, etc.) necesarios para la prueba.
       </li>
       <li>A continuación, se ejecuta el método que se va a probar
       </li>
-      <li>y, por último, se ejecuta el método con el atributo [<i>TearDown</i>]. Por lo general, se utiliza para liberar los recursos asignados por el método con el atributo [<i>SetUp</i>].
+      <li>y, por último, se ejecuta el método con el atributo [TearDown]. Por lo general, sirve para liberar los recursos movilizados por el método con el atributo [SetUp].
       </li>
     </ul>
   </li>
-  <li>En nuestra prueba, no hay recursos que asignar antes de cada prueba y luego desasignar después. Por lo tanto, no necesitamos métodos con los atributos [<i>SetUp</i>] y [<i>TearDown</i>]. Para el ejemplo, hemos incluido, en las líneas 23–26, un método con el atributo [<i>SetUp</i>].
+  <li>En nuestra prueba, no hay recursos que asignar antes de cada prueba y que luego desasignar. Por lo tanto, no necesitamos métodos con los atributos [SetUp] y [TearDown]. A modo de ejemplo, hemos presentado, en las líneas 23-26, un método con el atributo [SetUp].
   </li>
-  <li>Líneas 17-20: El constructor de la clase inicializa el campo privado [pamDao] utilizando Spring y [App.config].
+  <li>Líneas 17-20: el constructor de la clase inicializa el campo privado [pamDao] utilizando Spring y [App.config].
   </li>
-  <li>Líneas 29-32: Prueba del método [GetAllIdentitesEmployes]
+  <li>Líneas 29-32: prueban el método [GetAllIdentitesEmployes]
   </li>
-  <li>Líneas 35-42: Prueba del método [GetCotisations]
+  <li>líneas 35-42: prueban el método [GetCotisations]
   </li>
-  <li>Líneas 45–53: Prueba del método [GetEmploye]
+  <li>líneas 45-53: prueban el método [GetEmploye]
   </li>
-  <li>Líneas 56–65: Prueba del método [GetEmploye] cuando se produce una excepción.
+  <li>líneas 56-65: prueban el método [GetEmploye] en caso de excepción.
   </li>
 </ul>
 
-<p>La generación del proyecto crea el archivo DLL [pam-dao-spring-nhibernate.dll] en la carpeta [bin/Release]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000027E00000260BF2EDDD4.png" width="319" height="304" style="display:inline-block; margin:4px;width:8.44cm;height:8.043cm;" class="odt-zoomable" data-zoom-src="images/100000000000027E00000260BF2EDDD4.png" /></td></tr></table>
+<p>La generación del proyecto crea los archivos DLL y [pam-dao-spring-nhibernate.dll] en la carpeta [bin/Release]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000027E00000260BF2EDDD4.png" width="319" height="304" style="display:inline-block; margin:4px;width:8.44cm;height:8.043cm;" class="odt-zoomable" data-zoom-src="images/100000000000027E00000260BF2EDDD4.png" /></td></tr></table>
 
-<p>Cargamos el archivo DLL [pam-dao-spring-nhibernate.dll] mediante la herramienta [NUnit-Gui], versión 2.5, y ejecutamos las pruebas:</p>
-<p><img src="images/100000000000019F000000B086334CAA.png" width="293" height="124" style="width:7.74cm;height:3.283cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019F000000B086334CAA.png" /></p>
-<p>En el ejemplo anterior, las pruebas se han realizado con éxito.</p>
-<p><a id="refheading1885361168461456"></a>
-<a id="daodll1"></a></p>
-<h3 id="224-generacion-de-la-dll-de-la-capa-dao-con">2.2.4. <span style="color: #4f81bd"><strong>Generación de la DLL de la capa [dao] con</strong></span></h3>
-<p>Una vez que la clase [PamDaoNHibernate] se haya escrito y probado, generaremos la DLL de la capa [dao] de la siguiente manera:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000007910000023BC381A753.png" width="680" height="201" style="display:inline-block; margin:4px;width:17.997cm;height:5.306cm;" class="odt-zoomable" data-zoom-src="images/10000000000007910000023BC381A753.png" /></td></tr></table>
+<p>Se cargan los archivos DLL y [pam-dao-spring-nhibernate.dll] con la herramienta [NUnit-Gui], version 2.5 y se ejecutan las pruebas:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000019F000000B086334CAA.png" width="293" height="123" style="display:inline-block; margin:4px;width:7.74cm;height:3.26cm;" class="odt-zoomable" data-zoom-src="images/100000000000019F000000B086334CAA.png" /></td></tr></table>
+
+<p>En el ejemplo anterior, las pruebas se han superado.</p>
+<p><span id="refheading1885361168461456" name="refheading1885361168461456" class="odt-bookmark-anchor"></span>
+<span id="daodll1" name="daodll1" class="odt-bookmark-anchor"></span></p>
+<h3 id="224-generacion-de-l-e-la-dll-de-la-capa-dao">2.2.4. <span style="color: #4f81bd"><strong>Generación de l</strong> <strong>e la DLL de la capa [dao]</strong></span></h3>
+<p>Una vez escrita y probada la clase [PamDaoNHibernate], se generará la DLL a partir de la capa [dao] de la siguiente manera:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007910000023BC381A753.png" width="680" height="200" style="display:inline-block; margin:4px;width:17.997cm;height:5.304cm;" class="odt-zoomable" data-zoom-src="images/10000000000007910000023BC381A753.png" /></td></tr></table>
 
 <ul>
-  <li>[1], los programas de prueba se excluyen del ensamblado del proyecto
+  <li>[1], los programas de prueba se excluyen del ensamblaje del proyecto
   </li>
   <li>[2,3], configuración del proyecto
   </li>
   <li>[4], generación del proyecto
   </li>
-  <li>La DLL se genera en la carpeta [bin/Release] [5].
+  <li>DLL se genera en la carpeta [bin/Release] [5].
   </li>
 </ul>
 
