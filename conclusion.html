@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://stahe.github.io/es-nhibernate-dotnet-dec-2011/conclusion.html">
       
       
-        <link rel="prev" href="integracion-spring--nhibernate.html">
+        <link rel="prev" href="integracion-de-spring-con-nhibernate.html">
       
       
       
@@ -303,14 +303,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introduccion-al-orm-nhibernate.html" class="md-nav__link">
+      <a href="introduccion-a-orm-nhibernate.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introducción al ORM NHibernate
+    1. Introducción a ORM NHibernate
   
 
     
@@ -330,14 +330,14 @@
   
   
     <li class="md-nav__item">
-      <a href="integracion-spring--nhibernate.html" class="md-nav__link">
+      <a href="integracion-de-spring-con-nhibernate.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Integración Spring / NHibernate
+    2. Integración de Spring con NHibernate
   
 
     
@@ -406,25 +406,25 @@
 
 <p><span id="refheading867052117501572" name="refheading867052117501572" class="odt-bookmark-anchor"></span></p>
 <h1 id="3-conclusion">3. <span style="color: #365f91">Conclusión</span></h1>
-<p>Hemos presentado los conceptos importantes de Nhibernate. El código de los ejemplos está disponible |ICI| en forma de dos proyectos de Visual Studio 2010.</p>
+<p>Hemos presentado los conceptos más importantes de NHibernate. El código de los ejemplos está disponible |ICI| en forma de dos proyectos de Visual Studio 2010.</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000070B0000035CC6A3892B.png" width="680" height="324" style="display:inline-block; margin:4px;width:17.997cm;height:8.583cm;" class="odt-zoomable" data-zoom-src="images/100000000000070B0000035CC6A3892B.png" /></td></tr></table>
 
 <p>El proyecto [pam-nhibernate-demos] incluye tres archivos de configuración [1]:</p>
 <ul>
-  <li>uno para el SGBD MySQL [App.config.MySQL]
+  <li>uno para el SGBD, MySQL y [App.config.MySQL]
   </li>
   <li>uno para SGBD, SQL y Server [App.config.SQLServer]
   </li>
-  <li>uno para el SGBD SQL Server Compact [App.config.SQLServerCe]
+  <li>uno para el servidor SGBD SQL Compact [App.config.SQLServerCe]
   </li>
 </ul>
 
-<p>Para utilizarlos, basta con sustituir [App.config] por el archivo adecuado.</p>
+<p>Para utilizarlos, basta con sustituir [App.config] por el archivo correspondiente.</p>
 <p>En [2], la carpeta completa que acompaña a este documento:</p>
 <ul>
   <li>la carpeta [databases] [3] contiene 
     <ul>
-      <li>un script SQL para generar la base MySQL
+      <li>un script SQL para generar la base de datos MySQL
       </li>
       <li>una base de datos SQL Server 2005
       </li>
@@ -434,7 +434,7 @@
   </li>
   <li>la carpeta [libnet4] [4] contiene los archivos DLL necesarios para el proyecto de Visual Studio.
   </li>
-  <li>Las carpetas [pam-nhibernate-demos] y [pam-spring-nhibernate-dao] corresponden a los dos proyectos de Visual Studio 2010 estudiados anteriormente.
+  <li>Las carpetas [pam-nhibernate-demos] y [pam-spring-nhibernate-dao] corresponden a los dos proyectos de Visual Studio 2010 analizados anteriormente.
   </li>
 </ul>
 
@@ -448,11 +448,11 @@
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000076F0000015CFFB7ECD1.png" width="680" height="124" style="display:inline-block; margin:4px;width:17.997cm;height:3.29cm;" class="odt-zoomable" data-zoom-src="images/100000000000076F0000015CFFB7ECD1.png" /></td></tr></table>
 
 <ul>
-  <li>La capa [1-dao] (dao=Data Access Object) se encarga del acceso a los datos. Estos se almacenan en una base de datos. La capa [dao] utiliza el marco Nhibernate para acceder a los datos.
+  <li>la capa [1-dao] (DAO = Data Access Object) se encarga del acceso a los datos. Estos se almacenan en una base de datos. La capa [dao] utiliza el framework NHibernate para acceder a los datos.
   </li>
-  <li>La capa [2-métier] se encarga del aspecto empresarial de la aplicación, el cálculo de una nómina.
+  <li>La capa [2-métier] se encarga del aspecto funcional de la aplicación: el cálculo de una nómina.
   </li>
-  <li>La capa [3-présentation] se encarga de la presentación de los datos al usuario y de la ejecución de sus consultas. Se trata de una capa web / ASP.NET.
+  <li>La capa [3-présentation] se encarga de presentar los datos al usuario y de ejecutar sus consultas. Se trata de una capa web / ASP.NET.
   </li>
   <li>Las tres capas son independientes gracias al uso de interfaces .NET
   </li>
